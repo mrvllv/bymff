@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/images/favicon.png">
+    <title>sayangg | Sorryy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container" id="mainContainer">
+        <div class="card">
+            <img src="/images/1.jpeg" alt="Cat Image">
+             <h2 style="color: red; font-family: Arial, Helvetica, sans-serif; margin-top: 4px;">sayangg ade</h2>
+            <p class="message" style="margin-top: -2px;">
+             babby listen to me, aku ga bermaksud gtu cantikk<br> okee sayangg, mau maafin aku ga? 🥺
+            </p>
+        </div>
+        <div class="buttons">
+            <button class="btn btn-yes" onclick="accept()">mau sayang</button>
+            <!-- <button class="btn btn-no" onclick="showToast()">Hayır</button> -->
+            <button class="btn btn-no" onClick="showToast()" id="noBtn">gamauk</button>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-content">
+            <div class="heart">💕</div>
+            <h2>yeyy thank u bbyy!</h2>
+            <p>aku janji ga bkl chat gtu lagii bby, aku nyesel. maaf ya sayangg lovee uu sm 😉.</p>
+        </div>
+    </div>
+ <script src="./scripts/index.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>
+
+<script>
+function showToast() {
+    Swal.fire({
+        toast: true,
+        position: 'top-end',
+        icon: 'error',
+        title: "orospoucocugu evete bas lan değerlerini skmiim serefsizkopek BAS EVET'e",
+        showConfirmButton: false,
+        timer: 3000,
+        timerProgressBar: true
+    });
+}
+
+    console.log('%c❤ Bunlar 😉 Senin İçin Eylül! ❤', 'color: #ff4081; font-size: 18px;');
+    console.log('%c❤ Eeh. İyi ki varsın :) ❤', 'color: #ff4081; font-size: 14px');
+    console.log('%cBu Kod: github.com/TPashaxrd/eylul-forgive', 'color: red; font-size: 13px;')
+</script>
